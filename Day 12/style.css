@@ -1,0 +1,101 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body{
+    text-align: center;
+    width: auto;
+    height: auto;
+}
+
+#myBtn button  {
+    padding: 25px;
+    border-radius: 15px;
+    background-color: turquoise;
+    color: aliceblue;
+}
+
+p {
+    margin: 20px;
+    padding: 10px;
+    letter-spacing: normal;
+    text-align: center;
+    color: blueviolet;
+}
+.box{
+    height: 50px;
+    width: 180px;
+    padding: 10px;
+    margin-left: 50px;
+    align-items: center;
+}
+
+#hideBtn  {
+    height: 45px;
+    width: 80px;
+    border-radius: 15px;
+    text-align: center;
+    background-color: rgb(190, 37, 196);
+    color: rgb(44, 145, 233);
+    border: 10px solid black;
+}
+
+.card{
+    margin: 15px;
+    padding: 20px;
+    border: 5px solid rosybrown;
+    background-color: coral;
+    color: black;
+}
+
+.box{
+    margin: 15px;
+    padding: 20px;
+    border: 5px solid rosybrown;
+    background-color: coral;
+    color: black;
+}
+
+.delete-btn{
+    padding: 25px;
+    border-radius: 15px;
+    background-color: turquoise;
+    color: aliceblue;
+}
+.menu-item{
+    padding: 25px;
+    border-radius: 15px;
+    background-color: turquoise;
+    color: aliceblue;
+}
+
+#player{
+    padding: 25px;
+    border-radius: 15px;
+    background-color: turquoise;
+    color: aliceblue;
+}
+
+#search{
+   padding: 25px;
+    border-radius: 15px;
+    background-color: turquoise;
+    color: aliceblue;   
+}
+
+textarea {
+margin: 15px;
+    padding: 20px;
+    border: 5px solid rosybrown;
+    background-color: coral;
+    color: black;
+}
+button{
+      padding: 25px;
+    border-radius: 15px;
+    background-color: turquoise;
+    color: aliceblue;
+}
